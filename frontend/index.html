@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Symptom Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Healthcare Symptom Checker</h1>
+        <p>Enter your symptoms below to get probable conditions and recommendations. This tool is for educational purposes only and not a substitute for professional medical advice.</p>
+        <textarea id="symptomsInput" placeholder="Describe your symptoms here..." rows="8"></textarea>
+        <button id="checkSymptomsBtn">Check Symptoms</button>
+        <div id="result" class="result-box">
+            <h2>Results:</h2>
+            <p id="resultText"></p>
+        </div>
+        <div id="loading" class="loading-spinner" style="display: none;"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
